@@ -9,8 +9,8 @@ This script allows you to run **engine-vs-engine matches** with flexible setting
 ### 1. Clone or download the repository
 
 ```bash
-git clone https://github.com/yourusername/yourrepo.git
-cd yourrepo
+git clone https://github.com/rezaxgz/chess-engine-test
+cd chess-engine-test
 ```
 
 ### 2. Install Python dependencies
